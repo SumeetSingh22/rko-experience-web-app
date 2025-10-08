@@ -1,0 +1,72 @@
+.game_screen{
+    border: 10px solid #cfcfcf;
+    border: 10px solid #cfcfcf;
+    border-radius: 32px;
+    width: calc(100% - 64px);
+    padding: 64px;
+    text-align: center;
+    margin: 0 32px 64px;
+    background:url('../../assets/mesh.png');
+    background-color: #fff;
+    background-repeat: repeat;
+    max-width: 1920px;
+    min-height: 40vh;
+}
+
+.container{
+    max-width: 1920px;
+    margin: auto;
+    padding: 0 12px;
+}
+
+
+
+.heading{
+    font-size: 2.75rem;
+    font-weight: 600;
+}
+
+.scenario_grid{
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+}
+.scenario_image_container{
+    max-width: 650px;
+    flex: 1 1 0;
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.scenario_image{
+    border: 10px solid #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.25);
+}
+
+.scenario_list{
+        flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.scenario_card{
+    text-align: left;
+    background: #fff;
+    padding: 32px;
+    border-radius: 32px;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.25);
+}
+
+.scenario_card:hover{
+    background-color: #FFDD33;
+    cursor: pointer;
+}
+
+.scenario_title{
+    font-size: 2rem;
+    font-weight: 600
+}
+.scenario_desc{
+    font-size: 1.25rem;
+}

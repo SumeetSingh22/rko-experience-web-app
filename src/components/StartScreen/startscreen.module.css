@@ -1,0 +1,29 @@
+
+.center{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-80%);
+  text-align: center;
+}
+.logo{
+  height: 244px;
+}
+
+.bottom{
+  font-size: 1.5rem;
+      box-sizing: border-box;
+    color: #fff;
+    position: absolute;
+    bottom: 20px;
+    display: flex;
+    width: 100%;
+    gap: 2rem;
+    justify-content: space-between;
+    padding: 0 53px;
+    text-transform: uppercase;
+}
+
+.bottom .bottom_right{
+  text-align: right;
+}

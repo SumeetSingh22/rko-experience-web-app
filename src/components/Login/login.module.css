@@ -1,0 +1,56 @@
+.game_screen{
+    border: 10px solid #cfcfcf;
+    border: 10px solid #cfcfcf;
+    border-radius: 32px;
+    width: calc(100% - 64px);
+    padding: 64px;
+    text-align: center;
+    margin: 0 32px 64px;
+    background:url('../../assets/mesh.png');
+    background-color: #fff;
+    background-repeat: repeat;
+    max-width: 1920px;
+    min-height: 40vh;
+}
+
+.container{
+    max-width: 1140px;
+    margin: auto;
+    padding: 0 12px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+        gap: 32px;
+}
+.input_group{
+    display: flex;
+    gap: 0.5rem;
+    flex-direction: column;
+    text-align: left
+}
+
+.input_group label{
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.input_group input{
+    width: 100%;
+    border: 3px solid #cfcfcf;
+    padding: 16px 22px;
+    font-size: 2rem;
+    font-weight: 300;
+    box-shadow: 0 9.2px 4.6px rgba(0,0,0,0.25);;
+}
+
+.heading{
+    font-size: 2.75rem;
+    font-weight: 600;
+}
+.button_group{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
